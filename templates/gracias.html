@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal Académico • Sesión iniciada</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" type="image/png" href="{{ url_for('static', filename='favicon.png') }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap">
+  <style>body{font-family:"Inter",sans-serif}</style>
+</head>
+<body class="min-h-screen bg-indigo-600 flex items-center justify-center text-white text-center">
+  <div>
+    <svg class="mx-auto mb-6 w-24 h-24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="12" cy="12" r="9" />
+    </svg>
+    <h2 class="text-3xl font-semibold mb-2">¡Gracias por participar!</h2>
+    <p class="opacity-80">Puedes cerrar esta ventana.</p>
+  </div>
+</body>
+</html>
